@@ -1,0 +1,17 @@
+services:
+  belajar-golang-dasar:
+    build: .
+    image: belajar-golang-dasar:latest
+    container_name: belajar-golang-dasar
+    restart: always
+    ports:
+      - "9000:8080"
+    networks:
+      - shared-network
+    volumes:
+      - .:/app
+      - /app/tmp
+
+networks:
+  shared-network:
+    external: true

@@ -1,0 +1,14 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  # Perintah untuk compile aplikasi Go Anda
+  cmd = "go build -buildvcs=false -o ./tmp/main ."
+  # File binary hasil compile yang akan dijalankan
+  bin = "./tmp/main"
+  # Ekstensi file yang akan dipantau
+  include_ext = ["go", "tpl", "tmpl", "toml", "html", "env"]
+  # Folder yang diabaikan agar tidak memberatkan file watcher
+  exclude_dir = ["assets", "tmp", "vendor", ".git"]
+  # Delay sebelum re-compile (dalam milidetik)
+  delay = 1000
