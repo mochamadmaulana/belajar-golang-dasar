@@ -9,6 +9,10 @@ Dikarenakan PC saya jadul/kentang maka saya memutuskan untuk belajar golang dasa
 
 ## Materi yang dipelajari :
 - Setup project
+- type data number
+- type data boolean
+- type data string
+- variable
 
 ## Struktur Folder
 ```text
